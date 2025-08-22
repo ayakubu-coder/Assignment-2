@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Media Page - About Me</title>
+</head>
+<body>
+
+  <h1>Welcome to My Media Showcase</h1>
+
+  <h2>Responsive Image (Using &lt;picture&gt;)</h2>
+  <picture>
+    <source media="(max-width: 600px)" srcset="images/me-mobile.jpg">
+    <source media="(max-width: 1024px)" srcset="images/me-tablet.jpg">
+    <source media="(min-width: 1025px)" srcset="images/me-desktop.jpg">
+    <img src="images/me-desktop.jpg" alt="A photo of me with coding background">
+  </picture>
+
+  <h2>Audio Introduction</h2>
+  <audio controls>
+    <source src="media/intro.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <h2>Intro Video</h2>
+  <video width="320" height="240" controls>
+    <source src="video.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+
+  <h2>Embedded PDF (Resume)</h2>
+  <embed src="media/resume.pdf" width="100%" height="400px" type="application/pdf">
+
+  <h2>Embedded YouTube Video</h2>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+    title="YouTube video" allowfullscreen></iframe>
+
+  <h2>Object Tag Example</h2>
+  <object data="media/bio.txt" width="400" height="200" type="text/plain">
+    Your browser does not support object tag.
+  </object>
+
+  <p><a href="index.html">Back to Profile Page</a></p>
+
+</body>
+</html>
